@@ -2,7 +2,7 @@
 
 AI & Data Science student building Machine Learning and data projects.
 
-**Skills:** Python | Pandas | Scikit-learn | XGBoost | SQL | Microsoft Azure
+**Skills:** Python | Pandas | Scikit-learn | XGBoost | SQL | Power BI | Microsoft Azure
 
 **Currently learning:** Data Structures & Algorithms and MLOps
 

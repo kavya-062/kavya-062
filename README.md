@@ -2,6 +2,8 @@
 
 AI & Data Science student building Machine Learning and data projects.
 
+**CGPA:** 8.87 | **Microsoft Azure Certified** | **4 Projects** | **Data Science & Analytics Intern at Future Interns**
+
 **Skills:** Python | Pandas | Scikit-learn | XGBoost | SQL | Power BI | Microsoft Azure
 
 **Currently learning:** Data Structures & Algorithms and MLOps
